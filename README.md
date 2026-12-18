@@ -128,3 +128,5 @@ docs/SCREENSHOTS.md        the screenshots to capture from a real run
 - [ ] CI is green on GitHub
 
 Screenshots in docs/screenshots are rendered from run logs, not captured screenshots.
+
+License: MIT
