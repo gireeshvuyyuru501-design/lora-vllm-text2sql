@@ -1,0 +1,22 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+# Training outputs and caches: adapters and checkpoints are large and are rebuilt from the scripts
+outputs/
+checkpoints/
+wandb/
+*.safetensors
+*.bin
+*.pt
+vllm.log
+# Generated data is rebuilt from a seed with `python -m lorasql.data_gen`
+data/*.jsonl
+# Keep screenshots and small result files
+!docs/screenshots/
+
+# Local run logs (may contain account ids or ARNs): keep them out of git
+docs/run-logs/

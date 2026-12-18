@@ -1,0 +1,7 @@
+# Everything the CPU-only test suite needs (no torch, no GPU)
+duckdb>=1.1
+httpx>=0.27
+starlette>=0.40
+uvicorn>=0.30
+pytest>=8
+nbformat>=5.9
